@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveX - Car Rental</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-info-left">
+                <span><i class="fa-solid fa-location-dot"></i> 123 Drive Street, New York, NY 10001</span>
+                <span><i class="fa-solid fa-envelope"></i> support@carrent.com</span>
+                <span><i class="fa-solid fa-phone"></i> (212) 555-7890</span>
+            </div>
+            <div class="top-info-right">
+                <span><i class="fa-solid fa-headset"></i> 24/7 Customer Support</span>
+            </div>
+        </div>
+    </div>
+
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-car-side"></i>
+                <div class="logo-text">
+                    <span class="brand">DriveX</span>
+                    <span class="sub-brand">CAR RENTAL</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#" class="active">HOME</a>
+                <a href="#fleet">RENT A CAR <i class="fa-solid fa-chevron-down"></i></a>
+                <a href="#deals">DEALS</a>
+                <a href="#locations">LOCATIONS</a>
+                <a href="#how-it-works">SERVICES</a>
+                <a href="#reviews">COMPANY <i class="fa-solid fa-chevron-down"></i></a>
+                <a href="#footer">CONTACT US</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#" class="auth-link">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <span>Sign In /<br>Register</span>
+                </a>
+                <a href="#" class="btn-yellow">My Booking</a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1920&q=80">
+            <source src="car.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+            <div class="hero-text" data-aos="fade-right" data-aos-duration="900">
+                <h1>Drive Your Journey,<br><span>Your Way.</span></h1>
+                <p>Explore the world with comfort and style.<br>Best car rentals at the best prices.</p>
+
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div>
+                            <h4>No Hidden Charges</h4>
+                            <span>Transparent Pricing</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                        <div>
+                            <h4>Free Cancellation</h4>
+                            <span>Up to 48 Hours</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                        <div>
+                            <h4>24/7 Support</h4>
+                            <span>We're Here to Help</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-widget" data-aos="fade-up" data-aos-duration="900" data-aos-delay="150">
+                <div class="booking-tabs">
+                    <button class="tab-btn active" data-tab="rent"><i class="fa-solid fa-car"></i> Rent a Car</button>
+                    <button class="tab-btn" data-tab="oneway"><i class="fa-solid fa-route"></i> One Way</button>
+                    <button class="tab-btn" data-tab="longterm"><i class="fa-regular fa-calendar-days"></i> Long Term</button>
+                </div>
+
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group">
+                        <label>Pick-up Location</label>
+                        <div class="input-box">
+                            <select required>
+                                <option value="">Select Location</option>
+                                <option value="ny">New York, NY</option>
+                                <option value="la">Los Angeles, CA</option>
+                                <option value="chi">Chicago, IL</option>
+                                <option value="mia">Miami, FL</option>
+                            </select>
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pick-up Date</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Select Date" onfocus="(this.type='date')" required>
+                            <i class="fa-regular fa-calendar"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pick-up Time</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Select Time" onfocus="(this.type='time')" required>
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Drop-off Date</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Select Date" onfocus="(this.type='date')" required>
+                            <i class="fa-regular fa-calendar"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Drop-off Time</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Select Time" onfocus="(this.type='time')" required>
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-yellow search-btn">Search Cars</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section fleet-section" id="fleet">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div>
+                    <h2>CHOOSE YOUR RIDE</h2>
+                    <p>Find the perfect car for your next adventure</p>
+                </div>
+                <a href="#" class="btn-outline">View All Cars <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="slider-wrapper" data-aos="fade-up" data-aos-delay="100">
+                <div class="cards-grid-5" id="fleetGrid">
+                    <div class="car-card glass-card">
+                        <div class="car-img">
+                            <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=500&q=80" alt="Economy Cars">
+                        </div>
+                        <h3>Economy Cars</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-regular fa-user"></i> 4 Seats</span>
+                            <span><i class="fa-solid fa-suitcase-rolling"></i> 2 Bags</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="from">From</span>
+                            <span class="price">$29 <small>/ day</small></span>
+                        </div>
+                    </div>
+
+                    <div class="car-card glass-card">
+                        <div class="car-img">
+                            <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=500&q=80" alt="Sedans">
+                        </div>
+                        <h3>Sedans</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-regular fa-user"></i> 4 Seats</span>
+                            <span><i class="fa-solid fa-suitcase-rolling"></i> 3 Bags</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="from">From</span>
+                            <span class="price">$39 <small>/ day</small></span>
+                        </div>
+                    </div>
+
+                    <div class="car-card glass-card">
+                        <div class="car-img">
+                            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=500&q=80" alt="SUVs">
+                        </div>
+                        <h3>SUVs</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-regular fa-user"></i> 5 Seats</span>
+                            <span><i class="fa-solid fa-suitcase-rolling"></i> 4 Bags</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="from">From</span>
+                            <span class="price">$59 <small>/ day</small></span>
+                        </div>
+                    </div>
+
+                    <div class="car-card glass-card">
+                        <div class="car-img">
+                            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=500&q=80" alt="Luxury Cars">
+                        </div>
+                        <h3>Luxury Cars</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-regular fa-user"></i> 4 Seats</span>
+                            <span><i class="fa-solid fa-suitcase-rolling"></i> 3 Bags</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="from">From</span>
+                            <span class="price">$89 <small>/ day</small></span>
+                        </div>
+                    </div>
+
+                    <div class="car-card glass-card">
+                        <div class="car-img">
+                            <img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=500&q=80" alt="Vans">
+                        </div>
+                        <h3>Vans</h3>
+                        <div class="car-specs">
+                            <span><i class="fa-regular fa-user"></i> 12 Seats</span>
+                            <span><i class="fa-solid fa-suitcase-rolling"></i> 6 Bags</span>
+                        </div>
+                        <div class="car-price">
+                            <span class="from">From</span>
+                            <span class="price">$99 <small>/ day</small></span>
+                        </div>
+                    </div>
+                </div>
+                <button class="next-circle-btn" id="nextFleet"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section promo-section">
+        <div class="container">
+            <div class="promo-grid">
+                <div class="promo-card promo-dark" data-aos="fade-right">
+                    <div class="promo-content">
+                        <span class="promo-tag">Weekend Special</span>
+                        <h3>Get 20% OFF</h3>
+                        <p>On all car rentals for this weekend</p>
+                        <a href="#" class="btn-yellow">Book Now</a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=600&q=80" alt="Weekend Special">
+                </div>
+
+                <div class="promo-card promo-light" data-aos="fade-left">
+                    <div class="promo-content">
+                        <span class="promo-tag">Long Term Rentals</span>
+                        <h3>Save Up to <span>30%</span></h3>
+                        <p>Perfect for business trips<br>and extended stays.</p>
+                        <a href="#" class="btn-dark">Learn More</a>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Long Term Rentals">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section deals-section" id="deals">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>TOP DEALS</h2>
+                <a href="#" class="view-link">View All Deals <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cards-grid-5" data-aos="fade-up" data-aos-delay="100">
+                <div class="deal-card glass-card">
+                    <span class="badge-off">15%<br>OFF</span>
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=500&q=80" alt="Toyota Corolla">
+                    </div>
+                    <h3>Toyota Corolla</h3>
+                    <div class="deal-price">
+                        <span class="new-price">$34</span>
+                        <span class="old-price">$40</span>
+                        <small>/ day</small>
+                    </div>
+                </div>
+
+                <div class="deal-card glass-card">
+                    <span class="badge-off">20%<br>OFF</span>
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=500&q=80" alt="Hyundai Elantra">
+                    </div>
+                    <h3>Hyundai Elantra</h3>
+                    <div class="deal-price">
+                        <span class="new-price">$36</span>
+                        <span class="old-price">$45</span>
+                        <small>/ day</small>
+                    </div>
+                </div>
+
+                <div class="deal-card glass-card">
+                    <span class="badge-off">25%<br>OFF</span>
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=500&q=80" alt="BMW 3 Series">
+                    </div>
+                    <h3>BMW 3 Series</h3>
+                    <div class="deal-price">
+                        <span class="new-price">$75</span>
+                        <span class="old-price">$100</span>
+                        <small>/ day</small>
+                    </div>
+                </div>
+
+                <div class="deal-card glass-card">
+                    <span class="badge-off">30%<br>OFF</span>
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=500&q=80" alt="Audi A4">
+                    </div>
+                    <h3>Audi A4</h3>
+                    <div class="deal-price">
+                        <span class="new-price">$70</span>
+                        <span class="old-price">$100</span>
+                        <small>/ day</small>
+                    </div>
+                </div>
+
+                <div class="deal-card glass-card">
+                    <span class="badge-off">10%<br>OFF</span>
+                    <div class="car-img">
+                        <img src="https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?auto=format&fit=crop&w=500&q=80" alt="Range Rover Evoque">
+                    </div>
+                    <h3>Range Rover Evoque</h3>
+                    <div class="deal-price">
+                        <span class="new-price">$99</span>
+                        <span class="old-price">$110</span>
+                        <small>/ day</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section steps-section" id="how-it-works">
+        <div class="container">
+            <h2 class="center-title" data-aos="fade-up">HOW IT WORKS</h2>
+
+            <div class="steps-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="step-item">
+                    <div class="step-circle"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <div class="step-info">
+                        <h4>1. Search</h4>
+                        <p>Choose location, dates and find your car.</p>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-right-long step-arrow"></i>
+
+                <div class="step-item">
+                    <div class="step-circle"><i class="fa-regular fa-calendar-check"></i></div>
+                    <div class="step-info">
+                        <h4>2. Book</h4>
+                        <p>Select your car and complete booking.</p>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-right-long step-arrow"></i>
+
+                <div class="step-item">
+                    <div class="step-circle"><i class="fa-solid fa-car-side"></i></div>
+                    <div class="step-info">
+                        <h4>3. Pick Up</h4>
+                        <p>Pick up your car from the selected location.</p>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-right-long step-arrow"></i>
+
+                <div class="step-item">
+                    <div class="step-circle"><i class="fa-solid fa-key"></i></div>
+                    <div class="step-info">
+                        <h4>4. Drive & Enjoy</h4>
+                        <p>Enjoy your ride with peace of mind.</p>
+                    </div>
+                </div>
+                <i class="fa-solid fa-arrow-right-long step-arrow"></i>
+
+                <div class="step-item">
+                    <div class="step-circle"><i class="fa-solid fa-rotate-left"></i></div>
+                    <div class="step-info">
+                        <h4>5. Return</h4>
+                        <p>Return the car on time at the same location.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+        <div class="container">
+            <h2 class="section-title-left" data-aos="fade-up">WHAT OUR CUSTOMERS SAY</h2>
+
+            <div class="reviews-layout">
+                <div class="reviews-cards" data-aos="fade-right">
+                    <div class="review-card glass-card">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="John D.">
+                            <span>- John D.</span>
+                        </div>
+                        <div class="review-body">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"Excellent service and great prices! The car was clean and in perfect condition. Will definitely book again."</p>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Sarah L.">
+                            <span>- Sarah L.</span>
+                        </div>
+                        <div class="review-body">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"Easy booking process and friendly staff. Highly recommended for anyone looking to rent a car."</p>
+                        </div>
+                    </div>
+
+                    <div class="review-card glass-card">
+                        <div class="reviewer-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Michael T.">
+                            <span>- Michael T.</span>
+                        </div>
+                        <div class="review-body">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p>"Smooth pick-up and drop-off experience. Great selection of vehicles at unbeatable daily rates."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="app-banner" data-aos="fade-left">
+                    <div class="app-info">
+                        <h3>Download Our App</h3>
+                        <p>Book your ride anytime,<br>anywhere!</p>
+                        <div class="store-buttons">
+                            <a href="#" class="store-btn">
+                                <i class="fa-brands fa-google-play"></i>
+                                <div>
+                                    <small>GET IT ON</small>
+                                    <span>Google Play</span>
+                                </div>
+                            </a>
+                            <a href="#" class="store-btn">
+                                <i class="fa-brands fa-apple"></i>
+                                <div>
+                                    <small>Download on the</small>
+                                    <span>App Store</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="phone-notch"></div>
+                            <div class="phone-brand">DriveX</div>
+                            <img src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=300&q=80" alt="App Car">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fa-solid fa-car-side"></i>
+                        <div class="logo-text">
+                            <span class="brand">DriveX</span>
+                            <span class="sub-brand">CAR RENTAL</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Your trusted partner for car rentals worldwide. Quality cars, best prices, and exceptional service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>QUICK LINKS</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#fleet">Rent a Car</a></li>
+                        <li><a href="#deals">Deals</a></li>
+                        <li><a href="#locations">Locations</a></li>
+                        <li><a href="#footer">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>OUR SERVICES</h4>
+                    <ul>
+                        <li><a href="#">One Way Rental</a></li>
+                        <li><a href="#">Long Term Rental</a></li>
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Corporate Rental</a></li>
+                        <li><a href="#">Travel Partners</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" id="locations">
+                    <h4>TOP LOCATIONS</h4>
+                    <ul>
+                        <li><a href="#">New York</a></li>
+                        <li><a href="#">Los Angeles</a></li>
+                        <li><a href="#">Chicago</a></li>
+                        <li><a href="#">Miami</a></li>
+                        <li><a href="#">Orlando</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>CONTACT US</h4>
+                    <ul class="contact-list">
+                        <li><i class="fa-solid fa-location-dot"></i> 123 Drive Street,<br>New York, NY 10001</li>
+                        <li><i class="fa-solid fa-phone"></i> (212) 555-7890</li>
+                        <li><i class="fa-solid fa-envelope"></i> support@carrent.com</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>WE ACCEPT</h4>
+                    <div class="payment-grid">
+                        <span class="pay-badge">VISA</span>
+                        <span class="pay-badge mc"><i class="fa-brands fa-cc-mastercard"></i></span>
+                        <span class="pay-badge amex">AMEX</span>
+                        <span class="pay-badge">PayPal</span>
+                        <span class="pay-badge"><i class="fa-brands fa-apple"></i> Pay</span>
+                        <span class="pay-badge">G Pay</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 DriveX Car Rental. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
